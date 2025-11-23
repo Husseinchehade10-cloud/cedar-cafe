@@ -5,35 +5,31 @@ import "../styles/NavBar.css";
 const NavBar = () => {
   const [open, setOpen] = useState(false);
 
-  const toggleMenu = () => {
-    setOpen(!open);
-  };
+  const toggleMenu = () => setOpen(!open);
+  const closeMenu = () => setOpen(false);
 
   return (
-    <div className="navbar">
+    <nav className="navbar">
 
-     
-      <div className="leftSide">
-        <Link to="/" className="logo-text">Cedar Café</Link>
+      <div className="logo">
+        <Link to="/" onClick={closeMenu}>Cedar Café</Link>
       </div>
 
-      
-      <div className="menu-btn" onClick={toggleMenu}>
-        <span className={open ? "bar open" : "bar"}></span>
-        <span className={open ? "bar open" : "bar"}></span>
-        <span className={open ? "bar open" : "bar"}></span>
+      <div className="hamburger" onClick={toggleMenu}>
+        <span className={open ? "line open" : "line"}></span>
+        <span className={open ? "line open" : "line"}></span>
+        <span className={open ? "line open" : "line"}></span>
       </div>
 
-    
-      <div className={open ? "rightSide openMenu" : "rightSide"}>
-        <Link to="/" > Home </Link>
-        <Link to="/about" > About </Link>
-        <Link to="/menu" > Menu </Link>
-        <Link to="/contact" > Contact </Link>
-        <Link to="/login" > Login </Link>
-      </div>
+      <ul className={open ? "nav-links open" : "nav-links"}>
+        <li><Link to="/" onClick={closeMenu}>Home</Link></li>
+        <li><Link to="/about" onClick={closeMenu}>About</Link></li>
+        <li><Link to="/menu" onClick={closeMenu}>Menu</Link></li>
+        <li><Link to="/contact" onClick={closeMenu}>Contact</Link></li>
+        <li><Link to="/login" onClick={closeMenu}>Login</Link></li>
+      </ul>
 
-    </div>
+    </nav>
   );
 };
 
