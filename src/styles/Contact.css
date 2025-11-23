@@ -1,0 +1,69 @@
+.contact-card {
+  margin-top: 0.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.form-row label {
+  color: #d1d5db;
+}
+
+.form-row input,
+.form-row textarea,
+.form-row select {
+  border-radius: 0.6rem;
+  border: 1px solid #374151;
+  background: rgba(15, 23, 42, 0.9);
+  padding: 0.55rem 0.75rem;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.form-row input:focus,
+.form-row textarea:focus,
+.form-row select:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 1px rgba(248, 113, 22, 0.4);
+}
+
+.error-text {
+  font-size: 0.8rem;
+  color: #fecaca;
+}
+
+.success-text {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #bbf7d0;
+}
+
+.btn-primary {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.18s ease-out;
+  background: linear-gradient(to right, #f97316, #ea580c);
+  color: white;
+  box-shadow: 0 12px 30px rgba(248, 113, 22, 0.45);
+  margin-top: 0.25rem;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}

@@ -1,0 +1,57 @@
+.login-section {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.login-card {
+  margin-top: 1.5rem;
+  padding: 1.5rem 1.8rem;
+}
+
+.login-form .form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.login-form label {
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+  color: #e5e7eb;
+}
+
+.login-form input {
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #374151;
+  background-color: #020617;
+  color: #f9fafb;
+  font-size: 0.9rem;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 1px #f97316;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.login-error {
+  color: #f97373;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-helper {
+  margin-top: 0.8rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.login-helper span {
+  color: #f97316;
+}

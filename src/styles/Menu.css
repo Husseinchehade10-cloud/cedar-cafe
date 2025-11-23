@@ -1,0 +1,35 @@
+.menu-grid {
+  margin-top: 1rem;
+}
+
+.menu-card {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.menu-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.menu-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.menu-price {
+  font-size: 1rem;
+  color: #f97316;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.menu-desc {
+  font-size: 0.9rem;
+  color: #d1d5db;
+  line-height: 1.5;
+}

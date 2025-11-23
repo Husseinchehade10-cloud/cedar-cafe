@@ -1,0 +1,71 @@
+
+.navbar {
+  width: 100%;
+  height: 70px;
+  background-color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+.leftSide .logo-text {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+.rightSide {
+  display: flex;
+  gap: 25px;
+}
+
+.rightSide a {
+  color: white;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+
+.menu-btn {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+
+  .rightSide {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 220px;
+    background-color: #111;
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+    transform: translateX(100%);
+    transition: 0.3s ease;
+  }
+
+ 
+  .openMenu {
+    transform: translateX(0);
+  }
+
+  .menu-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+  }
+
+  .menu-btn .bar {
+    width: 25px;
+    height: 3px;
+    background: white;
+    transition: 0.3s;
+  }
+
+}
